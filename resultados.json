@@ -1,0 +1,118 @@
+{
+  "image_path": "placa_ejemplo.jpg",
+  "vehicles_detected": [],
+  "plates_detected": [
+    {
+      "bbox": [
+        5,
+        76,
+        620,
+        311
+      ],
+      "color_type": "blanca",
+      "plate_type": "publico",
+      "raw_text": "DES-567",
+      "validation": {
+        "valido": true,
+        "tipo": "particular",
+        "subtipo": "carro",
+        "formato_estandar": "DES-567",
+        "descripcion": "Vehículo particular (carro/camioneta)"
+      },
+      "vehicle_type_predicted": "carro",
+      "vehicle_type_source": "random_forest",
+      "vehicle_type_confidence": 0.68,
+      "ocr_detections": [
+        {
+          "text": "DES567",
+          "confidence": 0.661719546370454,
+          "bbox": [
+            [
+              "8",
+              "4"
+            ],
+            [
+              "254",
+              "4"
+            ],
+            [
+              "254",
+              "78"
+            ],
+            [
+              "8",
+              "78"
+            ]
+          ]
+        }
+      ],
+      "features": [
+        2.617021276595745,
+        11.881214701144868,
+        0.18021103615291473,
+        0.0,
+        0.8088150838955198,
+        9.0,
+        96.56470267570705,
+        32347.755169035412
+      ]
+    }
+  ],
+  "final_plates": [
+    {
+      "bbox": [
+        5,
+        76,
+        620,
+        311
+      ],
+      "color_type": "blanca",
+      "plate_type": "publico",
+      "raw_text": "DES-567",
+      "validation": {
+        "valido": true,
+        "tipo": "particular",
+        "subtipo": "carro",
+        "formato_estandar": "DES-567",
+        "descripcion": "Vehículo particular (carro/camioneta)"
+      },
+      "vehicle_type_predicted": "carro",
+      "vehicle_type_source": "random_forest",
+      "vehicle_type_confidence": 0.68,
+      "ocr_detections": [
+        {
+          "text": "DES567",
+          "confidence": 0.661719546370454,
+          "bbox": [
+            [
+              "8",
+              "4"
+            ],
+            [
+              "254",
+              "4"
+            ],
+            [
+              "254",
+              "78"
+            ],
+            [
+              "8",
+              "78"
+            ]
+          ]
+        }
+      ],
+      "features": [
+        2.617021276595745,
+        11.881214701144868,
+        0.18021103615291473,
+        0.0,
+        0.8088150838955198,
+        9.0,
+        96.56470267570705,
+        32347.755169035412
+      ]
+    }
+  ]
+}
